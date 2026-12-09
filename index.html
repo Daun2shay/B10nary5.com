@@ -1,36 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>B10nary5.com - A security blog by Cameron Groves</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <meta name="description" content="Practical security stories, scam analysis, and privacy guidance by Cameron Groves.">
+    <title>B10nary5 - Security notes and scam analysis</title>
     <link rel="stylesheet" href="/assets/css/main.css">
-
 </head>
-
 <body>
-    <div>
-        <nav>
-            <ul>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="index.html">Home</a></li>
+    <header class="site-header">
+        <nav class="nav-wrap" aria-label="Primary navigation">
+            <a class="brand" href="/index.html">B10nary5</a>
+            <ul class="nav-links">
+                <li><a href="/index.html" aria-current="page">Home</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/contact.html">Contact</a></li>
             </ul>
         </nav>
-    </div>
-    <h2>
-        <center>Click <a href="/posts/2023/10/20.html">Here</a> to read about the latest Ransom scam exploiting your
-            privacy
-            using sites like Instagram, Tinder, and Snapchat.</center>
-    </h2>
-    <h2>
-        <center>Click <a href="/posts/2023/11/19.html">Here</a> to read about a check scam using folks on
-            freelancer.com.</center>
-    </h2>
+    </header>
 
+    <main>
+        <section class="hero">
+            <p class="eyebrow">Security blog</p>
+            <h1>Know the scam. Protect the rest.</h1>
+            <p>Plain-language analysis of digital threats, privacy risks, and the tricks used to get people to part with money or information.</p>
+        </section>
 
+        <section class="post-grid" aria-label="Latest articles">
+            <article class="post-card">
+                <time datetime="2023-11-19">November 19, 2023</time>
+                <h2>Freelancer check scams: why “payment” is not payment</h2>
+                <p>A familiar remote-job message can hide an old trick involving fake checks, urgent shipping, and pressure to send money.</p>
+                <a href="/posts/2023/11/19.html">Read the warning</a>
+            </article>
+
+            <article class="post-card">
+                <time datetime="2023-10-20">October 20, 2023</time>
+                <h2>Nudes for ransom: what happens when private images become leverage</h2>
+                <p>How sextortion-style threats exploit shame and urgency, and the safest steps to take when a scammer makes demands.</p>
+                <a href="/posts/2023/10/20.html">Read the analysis</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">Security notes by Cameron Groves</footer>
 </body>
-
 </html>
